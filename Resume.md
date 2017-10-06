@@ -26,8 +26,8 @@ David is an experienced software developer with exceptional knowledge of Network
 * 2006 – 2008 Hospital Information System Analyst/Developer, BIT Computer, Korea (South)
 
 ### **Education**          
-* 2017 – 2020  Doctor of Philosophy (Optimizing Network Function Virtualization), University of Sydney, Australia                                                                            
-* 2016 – 2017  Master of Philosophy (Optimizing Network Function Virtualization), University of Sydney, Australia
+* 2017 – 2020  Doctor of Philosophy, University of Sydney, Australia                                                                            
+* 2016 – 2017  Master of Philosophy, University of Sydney, Australia
 * 2002 – 2006  Bachelor of Computer Engineering, Chonnam National University, Korea (South)
 
 ### Publications                                                                                    
