@@ -13,7 +13,7 @@ Email: dwjjang2 AT gmail DOT com
 * Excellent use of Linux/Unix shell script, and GNU debugger (GDB)
 * Large-scale Database: PostgreSQL Oracle, MS-SQL, Altibase In-memory DB
 * Proficient in SQL scripting 
-* Programming Language: C/C++ (Strong Object-Oriented Programming), Delphi, Visual Basic
+* Programming Language: C/C++, Delphi, Visual Basic
 * Linux System Programming: handling shared memory, message queue, network programming (TCP/IP, multicast UDP), multi-threaded programming
 * Atlassian Jira (Incident/Change Management)
 * Revision control system: CA Harvest, Git
