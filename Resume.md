@@ -32,6 +32,7 @@ David is an experienced software developer with exceptional knowledge of Network
 
 ### Publications                                                                                    
 **Conference Paper**
+-	Real-Time Virtual Network Function (VNF) Migration Toward Low Network Latency in Cloud Environments (10th IEEE International Conference on Cloud Computing, Cloud 2017)
 -	Network-Latency-Aware Virtual Network Function (VNF) Placement: Toward Minimizing Network Latency and Lead Time (The 9th IEEE International Conference on Cloud Computing Technology and Science, CloudCom 2017)
 
 **Book Chapter**
