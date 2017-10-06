@@ -68,7 +68,7 @@ Duties Summary:
 
 Key Projects:
 
-2013 – 2014  Hanwha Investment and Securities: KRX EXTURE+ new trading system project
+**2013 – 2014  Hanwha Investment and Securities: KRX EXTURE+ new trading system project**
 
 Market Data System Analyst/Developer
 
@@ -79,7 +79,7 @@ Duties:
 * Developed finance data online/batch processing programs (Bonds)
 * Conducted performance test (including heavy load test)
 
-2012 – 2013  Hanwha Investment and Securities: Next-generation trading system project
+**2012 – 2013  Hanwha Investment and Securities: Next-generation trading system project**
 
 (The project revenue is 20 million US dollars and I was responsible for all market data system development. This is a big project to re-develop all systems with 20 developers. It took about 18 months to complete it. The number of developed source files are around 1,000.)
 
@@ -94,7 +94,7 @@ Duties:
 * Planned and carried out functional test, integration test
 * Supported user test
 
-2011 – 2012  Hanwha Investment and Securities: Post-merger integration project
+**2011 – 2012  Hanwha Investment and Securities: Post-merger integration project**
 
 (Hanwha securities took over Prudential securities in 2011, two companies were merged in 2012. For this, we needed to integrate two different trading systems.)
 
@@ -107,7 +107,7 @@ Duties:
 * Converted server-sided message processing programs
 * Provided mobile application part project management
 
-2011 – 2012  Hanwha Investment and Securities: Mobile trading applications implementation project
+**2011 – 2012  Hanwha Investment and Securities: Mobile trading applications implementation project**
 
 (I managed projects, and developed bank-end programs, I completed these projects in time with a high quality. As a result, I was promoted to Assistant Manager and I could learn the project management skills.)
 
@@ -119,7 +119,7 @@ Duties:
 * Time management and business negotiation with clients 
 * Developed server-sided online message processing system for mobile application
 
-2009 – 2010  Hanwha Investment and Securities: KRX EXTURE new trading system project, and Interface system development project with different organizations
+**2009 – 2010  Hanwha Investment and Securities: KRX EXTURE new trading system project, and Interface system development project with different organizations**
 
 (This is a project to develop end-to-end connectivity system connecting to various organizations including KRX, bank, and credit card companies. All companies have different message transmit protocols so it was necessary to analyze message transmit protocols properly and make them real-time processes. Through these experiences, I got solid network programming skills including TCP/IP and multicast UDP)
 
@@ -133,16 +133,16 @@ Duties:
 * Developed bank interface system: Woori/Hana/NH
 * Developed credit card companies interface system: Citi/Samsung/Shinhan/BC/KB/Lotte
                                                                                                                       
-BIT Computer, Korea (South)
+**BIT Computer, Korea (South)**
 
 Apr 2006 – Oct 2008
 
 Hospital Information System Analyst/Developer 
 
 Duties:
-**Conducted Electric Medical Record (EMR) system projects, more than 15 mid-sized hospitals**
-**Regular application maintenance to improve performance and reflect customer requirements**
-**Provided system and process documentation to users**
-**Provided user training on the usage of the system; technical training for selected users**
+* Conducted Electric Medical Record (EMR) system projects, more than 15 mid-sized hospitals
+* Regular application maintenance to improve performance and reflect customer requirements
+* Provided system and process documentation to users
+* Provided user training on the usage of the system; technical training for selected users
 
 
