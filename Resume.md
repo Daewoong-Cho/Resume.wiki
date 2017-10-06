@@ -26,15 +26,10 @@ Email: dwjjang2 AT gmail DOT com
 * Strong interpersonal skills with stakeholders
 * Agile methodologies: Scrum, Kanban
 
-### **Career Summary**                                                                                                                                         
-* 2017 – 2016 Investment Platform Developer (Transact), Integrated Application Development, Australia 
-* 2009 – 2016 Trading Application Analyst/Developer, Hanwha S&C, Korea (South)
-* 2006 – 2008 Hospital Information System Analyst/Developer, BIT Computer, Korea (South)
-
 ### **Education**          
-* 2017 – 2020  Doctor of Philosophy, University of Sydney, Australia                                                                            
-* 2016 – 2017  Master of Philosophy, University of Sydney, Australia
-* 2002 – 2006  Bachelor of Computer Engineering, Chonnam National University, Korea (South)
+* 2017 – 2020  Ph.D in Computer Science, University of Sydney, Sydney, Australia
+* 2016 – 2017  M.Sc in Computer Science, University of Sydney, Sydney, Australia
+* 2002 – 2006  B.Sc in Computer Science, Chonnam National University, Korea (South)
 
 ### Publications                                                                                    
 **Conference Paper**
@@ -43,6 +38,20 @@ Email: dwjjang2 AT gmail DOT com
 
 **Book Chapter**
 -	Big-Data helps SDN to optimize its controllers in Big Data and Software Defined Networks (Institution of Engineering and Technology, IET)
+
+### **Research Interest** 
+* Optimization Techniques
+* Cloud Computing
+* Network Function Virtualization
+* Big Data Analytics
+* Parallel and Distributed Computing
+* Energy Efficient Computing
+* Resource Management
+
+### **Work Experience Summary**                                                                                                                                         
+* 2017 –      Investment Platform Developer (Transact), Integrated Application Development, Australia 
+* 2009 – 2016 Trading Application Analyst/Developer, Hanwha S&C, Korea (South)
+* 2006 – 2008 Hospital Information System Analyst/Developer, BIT Computer, Korea (South)
 
 ### **Work Experience**                                                                             
 **Integrated Application Development (former ObjectMastery), Australia**
