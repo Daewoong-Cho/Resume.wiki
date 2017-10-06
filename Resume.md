@@ -1,4 +1,10 @@
-David is an experienced software developer with exceptional knowledge of Network Function Virtualization (NFV). 
+Daewoong Cho is an experienced software developer with exceptional knowledge of Network Function Virtualization (NFV). 
+
+### **Contact** 
+
+Email: dwjjang2 AT gmail DOT com
+
+[LinkedIn](https://au.linkedin.com/in/daewoong-cho)
 
 ### **Technical Abilities**                                                                           
 * Strong Knowledge of SDN and NFV concepts: Published two conference papers and one book chapter related to NFV and SDN during my masters
